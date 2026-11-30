@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание 2. JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f4f4f9;
+            text-align: center;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin: 10px;
+            cursor: pointer;
+            border: none;
+            border-radius: 6px;
+            background-color: #2196F3;
+            color: white;
+        }
+        button:hover {
+            background-color: #1976D2;
+        }
+        #status {
+            margin-top: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Задание 2. Основы JavaScript</h1>
+        <p>Счётчик кликов: <strong id="counter">0</strong></p>
+        <button id="btn-plus">Увеличить (+1)</button>
+        <button id="btn-reset">Сбросить</button>
+        <p id="status">Нажмите на кнопку для проверки работы JS</p>
+    </div>
+
+    <script>
+        let count = 0;
+        const counterEl = document.getElementById('counter');
+        const statusEl = document.getElementById('status');
+
+        document.getElementById('btn-plus').addEventListener('click', () => {
+            count++;
+            counterEl.textContent = count;
+            statusEl.textContent = `Кнопка нажата ${count} раз(а)!`;
+        });
+
+        document.getElementById('btn-reset').addEventListener('click', () => {
+            count = 0;
+            counterEl.textContent = count;
+            statusEl.textContent = 'Счётчик сброшен.';
+        });
+    </script>
+</body>
+</html>
