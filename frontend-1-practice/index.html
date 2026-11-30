@@ -3,34 +3,131 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Задание 1. HTML/CSS</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 20px;
-            background-color: #f4f4f9;
-            color: #333;
-        }
-        .card {
-            background: white;
-            padding: 25px;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
-        }
-        h1 { color: #2196F3; }
-    </style>
+    <title>Выбор даты и времени — Барбершоп «Бритва»</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="card">
-        <h1>Задание 1. HTML и CSS</h1>
-        <p>Практическая работа по основам веб-разработки.</p>
-        <ul>
-            <li>Базовая структура HTML5-документа</li>
-            <li>Подключение и настройка стилей CSS</li>
-            <li>Работа с репозиторием GitHub</li>
-        </ul>
-    </div>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">БРИТВА • Барбершоп</a>
+            <nav class="nav">
+                <a href="#" class="nav-link">Услуги</a>
+                <a href="#" class="nav-link">Мастера</a>
+                <a href="#" class="nav-link active">Онлайн-запись</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <div class="page-head">
+            <span class="step-badge">Шаг 3 из 4</span>
+            <h1 class="page-title">Выберите дату и время</h1>
+            <p class="page-subtitle">Мастер: Дмитрий • Мужская стрижка и оформление бороды (2 200 ₽)</p>
+        </div>
+
+        <div class="booking-layout">
+            <!-- Блок календаря -->
+            <section class="card calendar-section">
+                <div class="calendar-top">
+                    <button type="button" class="arrow-btn" aria-label="Предыдущий месяц">‹</button>
+                    <h2 class="month-title">Октябрь 2026</h2>
+                    <button type="button" class="arrow-btn" aria-label="Следующий месяц">›</button>
+                </div>
+
+                <div class="weekdays">
+                    <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+                </div>
+
+                <div class="calendar-grid">
+                    <button type="button" class="day-btn disabled" disabled>28</button>
+                    <button type="button" class="day-btn disabled" disabled>29</button>
+                    <button type="button" class="day-btn disabled" disabled>30</button>
+                    <button type="button" class="day-btn disabled" disabled>1</button>
+                    <button type="button" class="day-btn disabled" disabled>2</button>
+                    <button type="button" class="day-btn disabled" disabled>3</button>
+                    <button type="button" class="day-btn disabled" disabled>4</button>
+
+                    <button type="button" class="day-btn">5</button>
+                    <button type="button" class="day-btn">6</button>
+                    <button type="button" class="day-btn">7</button>
+                    <button type="button" class="day-btn">8</button>
+                    <button type="button" class="day-btn">9</button>
+                    <button type="button" class="day-btn">10</button>
+                    <button type="button" class="day-btn">11</button>
+
+                    <button type="button" class="day-btn">12</button>
+                    <button type="button" class="day-btn">13</button>
+                    <button type="button" class="day-btn">14</button>
+                    <button type="button" class="day-btn">15</button>
+                    <button type="button" class="day-btn">16</button>
+                    <button type="button" class="day-btn selected">17</button>
+                    <button type="button" class="day-btn">18</button>
+
+                    <button type="button" class="day-btn">19</button>
+                    <button type="button" class="day-btn">20</button>
+                    <button type="button" class="day-btn">21</button>
+                    <button type="button" class="day-btn">22</button>
+                    <button type="button" class="day-btn">23</button>
+                    <button type="button" class="day-btn">24</button>
+                    <button type="button" class="day-btn">25</button>
+
+                    <button type="button" class="day-btn">26</button>
+                    <button type="button" class="day-btn">27</button>
+                    <button type="button" class="day-btn">28</button>
+                    <button type="button" class="day-btn">29</button>
+                    <button type="button" class="day-btn">30</button>
+                    <button type="button" class="day-btn">31</button>
+                    <button type="button" class="day-btn disabled" disabled>1</button>
+                </div>
+            </section>
+
+            <!-- Блок выбора времени -->
+            <section class="card slots-section">
+                <h2 class="section-title">Доступное время на 17 октября</h2>
+                <p class="slots-legend">Свободные окна отмечены белым, занятые — серым</p>
+
+                <div class="slots-group">
+                    <h3 class="period-title">Утро</h3>
+                    <div class="slots-grid">
+                        <button type="button" class="slot-btn busy" disabled>10:00</button>
+                        <button type="button" class="slot-btn">11:00</button>
+                        <button type="button" class="slot-btn">11:30</button>
+                    </div>
+                </div>
+
+                <div class="slots-group">
+                    <h3 class="period-title">День</h3>
+                    <div class="slots-grid">
+                        <button type="button" class="slot-btn selected">12:00</button>
+                        <button type="button" class="slot-btn busy" disabled>13:30</button>
+                        <button type="button" class="slot-btn">15:00</button>
+                        <button type="button" class="slot-btn">16:30</button>
+                    </div>
+                </div>
+
+                <div class="slots-group">
+                    <h3 class="period-title">Вечер</h3>
+                    <div class="slots-grid">
+                        <button type="button" class="slot-btn">18:00</button>
+                        <button type="button" class="slot-btn busy" disabled>19:30</button>
+                        <button type="button" class="slot-btn">20:30</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer-bar">
+        <div class="container footer-inner">
+            <div class="booking-summary">
+                <span class="summary-caption">Ваша запись:</span>
+                <strong class="summary-value">Суббота, 17 октября 2026 • 12:00</strong>
+            </div>
+            <div class="footer-actions">
+                <button type="button" class="btn-secondary">Назад</button>
+                <button type="button" class="btn-primary">Далее</button>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
